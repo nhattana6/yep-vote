@@ -1,46 +1,43 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
-<title>Hội rắn chốt quán YEP</title>
+<title>Hội rắn chốt Qua Đêm</title>
 <meta name="robots" content="noindex">
-<meta property="og:title" content="Hội rắn chốt quán YEP"><meta property="og:description" content="7 quán, mỗi người 1 phiếu. Vào vote đi!"><meta property="og:image" content="https://nhattana6.github.io/yep-vote/img/quadem-1.jpg">
+<meta property="og:title" content="Hội rắn chốt quán: Qua Đêm"><meta property="og:description" content="4/9 phiếu. Xem địa chỉ, menu và ai đã vote quán nào."><meta property="og:image" content="https://nhattana6.github.io/yep-vote/img/quadem-1.jpg">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Be+Vietnam+Pro:wght@400;500;700&display=swap">
 <style>
-:root{--bia:#ffc61a;--ink:#1e120a;--do:#d8201a;--den:#1e120a;--kem:#fff}
+:root{--bia:#ffc61a;--ink:#1e120a;--do:#d8201a}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:16px;scroll-behavior:smooth}
 body{margin:0;color-scheme:light;background:var(--bia);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Bungee,"Be Vietnam Pro",sans-serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:Bungee,"Be Vietnam Pro",sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.6vw,40px)}
 p{margin:0}img{display:block;max-width:100%}
-.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
-button,.btn{font:700 16px/1.2 "Be Vietnam Pro",sans-serif;min-height:46px;padding:10px 18px;border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
-.go{background:var(--do);border-color:var(--do);color:#fff}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.btn,button{font:700 16px/1.2 "Be Vietnam Pro",sans-serif;min-height:48px;padding:12px 20px;border:2px solid var(--ink);border-radius:8px;background:none;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.go{background:var(--ink);color:#fff}
 :focus-visible{outline:3px solid #0a5bd0;outline-offset:3px}
-input,textarea{font:16px/1.4 "Be Vietnam Pro",sans-serif;width:100%;padding:12px;border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink)}
-[hidden]{display:none!important}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 
 <style>
-.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
-.top h1{font-size:clamp(32px,5vw,52px)}
-.top .lead{margin-top:14px;font-size:17px;max-width:38ch}
-.top svg.coc{width:min(100%,330px);display:block;margin-top:10px}
-.dua{display:grid;gap:12px}
-.lane{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;text-align:left;width:100%;min-height:0;padding:0;border:0;background:none;color:inherit;font-weight:400}
-.lane b{font-size:16px}.lane .n{font:400 20px/1 Bungee,sans-serif}
-.track{grid-column:1/-1;height:26px;border-radius:13px;background:#e5a800;position:relative}
-.ran{height:100%;border-radius:13px;min-width:46px;background:var(--ink) repeating-linear-gradient(115deg,transparent 0 11px,#ffc61a55 11px 15px,transparent 15px 26px);position:relative;transition:width .7s cubic-bezier(.2,.8,.2,1)}
-.ran svg{position:absolute;right:-22px;top:-6px;width:52px;height:38px;color:var(--ink)}
-.lane.dau .ran{background-color:var(--do)}.lane.dau .ran svg{color:var(--do)}
-.ds-ten{grid-column:1/-1;font-size:15px;line-height:1.4;overflow-wrap:anywhere}.ds-ten:empty{display:none}
-.tt{margin-top:16px;font-weight:500}
-@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}.top .trai{display:grid;grid-template-columns:minmax(0,1fr) 34%;align-items:center;gap:12px}.top svg.coc{margin:0}}
+.chot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(720px,92vh)}
+.chu{padding:clamp(28px,4vw,64px) clamp(20px,4vw,64px) clamp(28px,4vw,64px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.chu h1{font-size:clamp(46px,7.4vw,104px);line-height:.95}
+.chu h1 small{display:block;font:700 clamp(19px,2vw,26px)/1.3 "Be Vietnam Pro",sans-serif;margin-bottom:12px}
+.chu .so{font-size:18px;max-width:36ch}
+.chu dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px}.chu dt{font-weight:700}.chu dd{margin:0}.chu dd a{color:inherit}
+.nut{display:flex;flex-wrap:wrap;gap:10px}
+.hinh{position:relative;background:#1e120a}
+.hinh>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.hinh svg{position:absolute;left:-78px;bottom:-14px;width:min(34%,230px);height:auto}
+@media(max-width:820px){.chot{grid-template-columns:minmax(0,1fr);min-height:0}.hinh{order:-1;aspect-ratio:4/3}.hinh svg{left:auto;right:10px;bottom:-22px;width:118px}.chu{padding-top:28px;padding-right:max(5vw,16px)}.chu h1{padding-right:60px}}
 </style>
-<header class="band"><div class="in top">
-<div class="trai"><div><h1>Hội rắn chốt quán YEP</h1>
-<p class="lead">7 quán, mỗi người 1 phiếu, đổi ý lúc nào cũng được. Rắn quán nào dài nhất thì cả hội bò về quán đó.</p></div>
-<svg class="coc" viewBox="0 0 330 330" role="img" aria-label="Con rắn quấn quanh ly bia">
+<header class="chot">
+<div class="chu"><h1><small>Hội rắn đã chốt quán YEP</small>Qua Đêm</h1>
+<p class="so"><b>4 trên 9 phiếu</b>, nhiều hơn mỗi quán xếp sau 2 phiếu.</p>
+<dl><dt>Địa chỉ</dt><dd>69 Hoàng Văn Thụ, Quy Nhơn Nam</dd><dt>Giờ mở</dt><dd>Từ 16:30 theo Google Maps</dd><dt>Đặt bàn</dt><dd><a href="tel:0833181098">0833 181 098</a></dd></dl>
+<div class="nut"><a class="btn go" href="https://maps.app.goo.gl/sYGuuVSmKUC7NgoY8" target="_blank" rel="noopener">Chỉ đường</a><a class="btn" href="#phieu">Xem ai vote gì</a></div></div>
+<div class="hinh"><img src="img/quadem-1.jpg" alt="Mặt tiền quán Qua Đêm buổi tối, biển hiệu sáng đèn"><svg class="coc" viewBox="0 0 330 330" role="img" aria-label="Con rắn quấn quanh ly bia">
 <ellipse cx="160" cy="306" rx="128" ry="14" fill="#e5a800"/>
 <g fill="none" stroke="#8f120e" stroke-width="34" stroke-linecap="round"><path d="M72 176C100 150 220 150 246 172"/><path d="M72 246C100 220 220 220 246 242"/></g>
 <path d="M238 130h28q30 0 30 34v50q0 34-30 34h-28" fill="none" stroke="#fff" stroke-width="18"/>
@@ -55,125 +52,118 @@ input,textarea{font:16px/1.4 "Be Vietnam Pro",sans-serif;width:100%;padding:12px
 <circle cx="98" cy="40" r="9" fill="#fff"/><circle cx="101" cy="41" r="4.500" fill="#1e120a"/>
 <path d="M142 50l24 4 10-6m-10 6 8 9" fill="none" stroke="#1e120a" stroke-width="4" stroke-linecap="round"/>
 </svg></div>
-<div><div class="dua" id="dua"></div><p class="tt" id="tt" role="status">Đang lấy kết quả…</p></div>
-</div></header>
+</header>
 
 <style>
-.quan{background:var(--den);color:#fff}
-.quan h2{font-size:clamp(26px,3.4vw,38px);color:var(--bia)}
-.quan>.in>p{margin-top:8px;max-width:64ch}
-.ds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px;margin-top:32px}
-.q{display:flex;flex-direction:column;gap:12px;scroll-margin-top:16px}
-.q:last-child:nth-child(odd){grid-column:1/-1}
-.anh{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:10px;scrollbar-color:#ffc61a transparent}
-.anh button{flex:0 0 86%;scroll-snap-align:start;padding:0;border:0;border-radius:10px;overflow:hidden;position:relative;background:#33241a;aspect-ratio:4/3}
-.anh img{width:100%;height:100%;object-fit:cover}
-.anh .m img{object-position:top}
-.anh span{position:absolute;left:10px;bottom:10px;background:var(--bia);color:var(--ink);padding:5px 10px;border-radius:6px;font-size:14px}
-.q:last-child:nth-child(odd) .anh button{flex-basis:44%}
-.q h3{font-size:24px}
-.q .gia{font-weight:700;color:var(--bia);font-size:17px}
-.q ul{margin:0;padding:0;list-style:none;display:grid;gap:0}
-.q li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #4a372a;padding:6px 0}.q li b{white-space:nowrap}
-.q .luu{font-size:15px;color:#e8d9cc}
-.q .tt2{font-size:15px}.q a:not(.btn){color:var(--bia)}
-.nut{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:4px}.nut .go{flex:1 1 180px}
-.q.toi .go{background:var(--bia);border-color:var(--bia);color:var(--ink)}
-.ai{display:flex;flex-wrap:wrap;gap:6px}.ai span{background:#3a2a1f;border-radius:6px;padding:4px 10px;font-size:14px;display:inline-flex;align-items:center;gap:6px;overflow-wrap:anywhere}
-.ai button{min-height:28px;min-width:28px;padding:0;border:0;background:none;color:#fff}
-@media(max-width:760px){.ds{grid-template-columns:minmax(0,1fr)}.q:last-child:nth-child(odd) .anh button{flex-basis:86%}}
+.phieu{background:#fff}
+.phieu .mo{margin-top:10px;max-width:62ch}
+.bang{margin-top:32px;display:grid;gap:20px}
+.hang{display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 20px;align-items:center}
+.hang h3{font-size:18px}.hang h3 span{display:block;font:500 15px/1.4 "Be Vietnam Pro",sans-serif}
+.ran{display:flex;align-items:stretch;height:58px;color:var(--ink)}
+.dot{flex:0 0 calc((100% - 44px)/4);margin-left:-16px;padding:4px 8px 4px 24px;background:var(--ink);box-shadow:inset -5px 0 0 #ffc61a;border-radius:0 29px 29px 0;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:15px;line-height:1.2;overflow-wrap:anywhere;position:relative}
+.dot:first-child{margin-left:0;padding-left:14px;border-radius:29px}
+.ran svg{flex:none;width:70px;height:58px;margin-left:-20px}
+.nhat .ran{color:var(--do)}.nhat .dot{background:var(--do)}.nhat h3{color:#b01510}
+.khong{color:#5d4a3d}
+@media(max-width:700px){.hang{grid-template-columns:minmax(0,1fr)}.hang h3 span{display:inline;margin-left:8px}.dot{font-size:13px;padding:4px 7px 4px 19px}.dot:first-child{padding-left:8px}}
 </style>
-<main class="band quan"><div class="in"><h2>Soi quán, soi menu</h2>
-<p>Bấm vào ảnh để phóng to. Giá chép từ menu, hóa đơn khách chụp hoặc bài review, nên gọi quán xác nhận trước khi đặt bàn.</p>
-<div class="ds" id="ds"></div></div></main>
+<section class="band phieu" id="phieu"><div class="in">
+<h2>Mỗi đốt rắn là một phiếu</h2>
+<p class="mo">Tên trên từng đốt là người đã bỏ phiếu đó. Không có phiếu ẩn, không có phiếu nhân hệ số.</p>
+<div class="bang" id="bang"></div>
+</div></section>
 
 <style>
-footer{background:var(--do);color:#fff;font-size:15px}footer p{max-width:80ch}
-dialog{border:0;border-radius:12px;padding:24px;width:min(460px,calc(100vw - 32px));color:var(--ink);background:#fff}
+.minh{background:var(--ink);color:#fff}
+.minh h2{color:var(--bia)}
+.cot{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);margin-top:28px}
+table{width:100%;border-collapse:collapse}caption{text-align:left;font-weight:700;padding-bottom:8px;font-size:18px}
+th{text-align:left;font-weight:500;color:#e8d9cc;font-size:15px}
+td,th{padding:10px 12px 10px 0;border-bottom:1px solid #4a372a;vertical-align:top;overflow-wrap:anywhere}
+td:first-child{font-variant-numeric:tabular-nums;white-space:nowrap}td:last-child,th:last-child{padding-right:0}
+tr.w td:last-child{color:var(--bia);font-weight:700}
+.luat h3{font:700 18px/1.4 "Be Vietnam Pro",sans-serif}.luat ul{margin:8px 0 26px;padding-left:20px}.luat li{margin:7px 0}
+.doi{border:2px solid var(--bia);border-radius:10px;padding:18px}
+.doi button{border-color:var(--bia);background:var(--bia);margin-top:14px}
+.doi p{margin-top:6px}
+@media(max-width:820px){.cot{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band minh"><div class="in">
+<h2>Kiểm phiếu công khai</h2>
+<div class="cot"><table><caption>Nhật ký 9 phiếu, sáng 29/12/2026</caption><thead><tr><th>Giờ</th><th>Người vote</th><th>Chọn quán</th></tr></thead><tbody id="so"></tbody></table>
+<div class="luat">
+<div class="doi"><h3>Đối chiếu với dữ liệu gốc</h3><p id="khop" role="status">Đang so với cơ sở dữ liệu…</p><button id="lai">So lại</button></div>
+<h3 style="margin-top:26px">Cách đếm</h3>
+<ul><li>Mỗi tên được 1 phiếu, quán nhiều phiếu nhất thắng.</li><li>Vote khóa lúc 11:19 ngày 29/12/2026. Từ đó trang chỉ còn xem, không ai thêm, đổi hay rút phiếu từ trang được nữa.</li><li>Giờ trong nhật ký là lần bỏ phiếu cuối của tên đó. Trước khi khóa, ai cũng được đổi ý.</li></ul>
+<h3>Điều cần biết</h3>
+<ul style="margin-bottom:0"><li>Trang nhận tên do mỗi người tự gõ, không kiểm tra danh tính. Thấy phiếu sai tên mình thì báo trong nhóm.</li><li>Một phiếu của TAN cho Qua Đêm nằm ở trang vote cũ nên không tính vào 9 phiếu này. Có tính thêm thì Qua Đêm vẫn thắng, 5 trên 10.</li></ul>
+</div></div></div></section>
+
+<style>
+.mon .cb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px;margin-top:28px}
+.cb article{border-top:3px solid var(--ink);padding:16px 0 28px}.cb h3{font-size:20px}.cb .g{font:400 34px/1.2 Bungee,sans-serif;color:#b01510;margin:4px 0 8px}
+.an{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px;align-items:stretch;margin-top:8px}
+.an button{padding:0;border:0;border-radius:10px;overflow:hidden;position:relative;background:var(--ink)}
+.an img{width:100%;height:100%;max-height:560px;object-fit:cover;object-position:top}
+.an span{position:absolute;left:12px;bottom:12px;background:#fff;padding:8px 14px;border-radius:6px}
+@media(max-width:760px){.mon .cb,.an{grid-template-columns:minmax(0,1fr)}.cb article{padding-bottom:18px}}
+dialog{border:0;padding:0;width:calc(100vw - 16px);max-width:1200px;height:calc(100dvh - 16px);max-height:none;border-radius:10px;background:var(--ink);overflow:hidden}
 dialog::backdrop{background:#1e120ae0}
-dialog h2{font-size:24px;margin-bottom:10px}dialog .h{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-#to{width:min(1200px,100vw - 16px);max-width:none;height:calc(100dvh - 16px);max-height:none;padding:0;background:var(--den);color:#fff;overflow:hidden}
-#to .k{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr)}
-#to .b{display:flex;gap:8px;align-items:center;padding:10px;flex-wrap:wrap}#to .b b{flex:1 1 140px}
-#to .v{overflow:auto;display:flex}#to .v img{margin:auto;max-width:100%;max-height:100%}
-#to.z .v img{flex:none;max-width:none;max-height:none;width:max(1500px,130%)}
+dialog>div{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr)}
+dialog .b{display:flex;gap:8px;justify-content:flex-end;padding:10px}dialog .b button{background:#fff}
+dialog .v{overflow:auto;display:flex}dialog .v img{margin:auto;max-width:100%;max-height:100%}
+dialog.z .v img{flex:none;max-width:none;max-height:none;width:max(1500px,130%)}
+footer{background:var(--do);color:#fff;font-size:15px}
 </style>
-<footer class="band"><div class="in"><p>Ảnh thuộc về các quán và khách đăng trên Google Maps, dùng để tham khảo khi chọn quán. Điểm sao, giờ mở cửa xem ngày 29/12/2026.</p></div></footer>
+<section class="band mon"><div class="in">
+<h2>Tới Qua Đêm thì gọi gì</h2>
+<p style="margin-top:10px;max-width:62ch">Mỗi combo ghi cho 4-6 người. Nếu đi 9 người thì gọi 2 combo hết khoảng 1,2-1,4 triệu, chưa tính bia.</p>
+<div class="cb">
+<article><h3>Combo Qua Đêm</h3><p class="g">599k</p><p>Gỏi sứa mắm nhĩ, ếch chiên bơ, bò cháy tiêu, tôm trái thơm, bò nhúng ớt</p></article>
+<article><h3>Combo Xuyên Đêm</h3><p class="g">599k</p><p>Salad lườn ngỗng, mực chiên tỏi, sụn gà chiên mắm, lẩu bắp bò, ba chỉ cháy riềng</p></article>
+<article><h3>Combo Quẩy Qua Đêm</h3><p class="g">699k</p><p>Salad cá hộp, lẩu Thái hải sản, chả ram tôm đất, dẻ sườn bò Mỹ sốt chanh dây, tôm bạc sốt Thái</p></article></div>
+<div class="an"><button data-a="img/quadem-2.jpg"><img src="img/quadem-2.jpg" alt="Salad lườn ngỗng ở Qua Đêm" loading="lazy"><span>Salad lườn ngỗng, 139k</span></button><button data-a="img/quadem-menu.jpg"><img src="img/quadem-menu.jpg" alt="Menu quán Qua Đêm" loading="lazy"><span>Mở menu</span></button></div>
+</div></section>
+<footer class="band" style="padding-block:28px"><div class="in"><p>Ảnh của quán và khách đăng trên Google Maps. Giá theo menu quán đăng tháng 8/2026, nên hỏi lại khi đặt bàn.</p></div></footer>
 
-<dialog id="ten" aria-labelledby="tenh"><form id="f"><h2 id="tenh">Vote</h2>
-<label for="ai"><b>Tên của bạn trong hội</b></label><input id="ai" maxlength="40" required autocomplete="nickname"><p style="font-size:15px;margin-top:6px">Vote lại đúng tên cũ là đổi phiếu. Trùng tên người khác thì thêm họ hoặc biệt danh.</p>
-<p id="loi" role="alert" style="color:#a8120d;margin-top:8px"></p>
-<div class="h"><button class="go" id="chot">Chốt phiếu</button><button type="button" data-x>Để sau</button></div></form></dialog>
-<dialog id="to" aria-label="Xem ảnh lớn"><div class="k"><div class="b"><b id="tot"></b><button id="lui">Trước</button><button id="toi">Sau</button><button id="zo">Phóng to</button><button data-x>Đóng</button></div><div class="v" tabindex="0"><img id="toa" alt=""></div></div></dialog>
+<dialog id="to" aria-label="Xem ảnh lớn"><div><div class="b"><button id="zo">Phóng to</button><button id="dong">Đóng</button></div><div class="v" tabindex="0"><img id="toa" alt=""></div></div></dialog>
 
 <script>
 {
-const Q=[
-{id:'hem15',t:'Hẻm15 Beer',sao:'4,6 sao (59 đánh giá)',dc:'15-17 Lê Văn Trung',gio:'Mở từ 16:00',sdt:'0937 042 198',map:'https://maps.app.goo.gl/oHJE4ugjhmRZAhxb8',gia:'Khoảng 100-200k/người',
- mon:[['Trứng cút lộn xào me','50k'],['Giò heo chiên','155k'],['Mẹt hải sản sốt Thái','195k'],['Bia Quy Nhơn chai','9k']],a:[['1','Không gian'],['2','Trứng non xào'],['menu','Menu']]},
-{id:'xeoxeo',t:'Xèo Xèo',sao:'3,6 sao (18 đánh giá)',dc:'85/54 Hoàng Văn Thụ, sau lưng Vinamilk',gio:'Mở từ 13:30',sdt:'0905 819 608',map:'https://maps.app.goo.gl/8ncrSkDTNX6kQuyv5',gia:'Món nướng 35-45k/phần',
- mon:[['Ba chỉ heo sốt cay nướng','35k'],['Bạch tuộc tẩm vị nướng','45k'],['Lẩu Thái chua cay lớn','155k'],['Bia Quy Nhơn','8k']],luu:'Chưa có ảnh menu, giá lấy từ hóa đơn khách chụp tháng 6/2026.',a:[['1','Không gian'],['2','Đồ nướng'],['menu','Hóa đơn có giá']]},
-{id:'quadem',t:'Qua Đêm 밤밤',sao:'4,9 sao (61 đánh giá)',dc:'69 Hoàng Văn Thụ',gio:'Mở từ 16:30',sdt:'0833 181 098',map:'https://maps.app.goo.gl/sYGuuVSmKUC7NgoY8',gia:'Combo 4-6 người: 599-699k',
- mon:[['Combo Quẩy Qua Đêm, 5 món','699k'],['Dẻ sườn bò Mỹ sốt chanh gừng','199k'],['Salad lườn ngỗng','139k'],['Gà tre nướng 1 con','199k']],a:[['1','Không gian'],['2','Salad lườn ngỗng'],['menu','Menu']]},
-{id:'gocchill',t:'Góc Chill',sao:'4,0 sao (mới 2 đánh giá)',dc:'29 Hoài Thanh',gio:'Mở từ 15:00',sdt:'0987 983 724',map:'https://maps.app.goo.gl/9eBdJwJZzQzioTFKA',gia:'Đa số món 49-120k, lẩu 149-250k',
- mon:[['Lườn ngỗng sốt chanh dây','99k'],['Sườn tháp chua cay','199k'],['Lẩu Thái hải sản','249k'],['Bia Quy Nhơn chai','8k']],a:[['1','Mặt tiền'],['2','Món xào, gỏi'],['menu','Menu trang 1'],['menu2','Menu trang 2']]},
-{id:'phuong',t:'Phường Beer',sao:'4,5 sao (36 đánh giá)',dc:'187 Lê Lợi',gio:'Mở từ 16:00',sdt:'0905 994 494',map:'https://maps.app.goo.gl/FkJidHb3QzrvHQHv6',gia:'Chưa có giá, gọi quán hỏi',
- mon:[['Lẩu bò kèm rau',''],['Mì xào bò',''],['Gỏi kèm bánh phồng','']],luu:'Chưa tìm được menu. Khách kể tối thứ Tư có saxophone.',a:[['1','Không gian'],['2','Lẩu bò'],['3','Món chiên']]},
-{id:'moc',t:'VIP Mộc',sao:'4,9 sao (3.095 đánh giá)',dc:'Nhậu Tới Sáng Mr Mộc, 07a Lê Duẩn',gio:'Đóng cửa 23:30 theo Google Maps',sdt:'0382 446 320',map:'https://www.google.com/maps/search/?api=1&query=Nh%E1%BA%ADu+T%E1%BB%9Bi+S%C3%A1ng+Mr+M%E1%BB%99c+Quy+Nh%C6%A1n',gia:'Khoảng 50-240k/món',
- mon:[['Hải sản tươi, tôm hùm',''],['Đồ nướng, món xào',''],['Lẩu cho nhóm đông','']],luu:'Chưa tìm được menu có giá. Hỏi quán về phòng VIP và mức chi tối thiểu.',a:[['1','Mặt tiền'],['2','Tôm hùm'],['3','Món nướng sốt cay']]},
-{id:'namthem',t:'VIP Năm Thêm',sao:'4,0 sao (24 đánh giá)',dc:'Hải Sản Tươi Sống Năm Thêm, đối diện 166 Nguyễn Thị Định',gio:'Mở tới 5:00 sáng theo Google Maps',sdt:'0974 884 056',map:'https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i+S%E1%BA%A3n+T%C6%B0%C6%A1i+S%E1%BB%91ng+N%C4%83m+Th%C3%AAm+Quy+Nh%C6%A1n',gia:'Khoảng 300-400k/người',
- mon:[['Hải sản chọn tại bể','theo cân'],['Ốc hương xào bắp',''],['Cua, tôm, mực, nhum nướng','']],luu:'Có phòng VIP kèm karaoke miễn phí theo bài review. Chưa tìm được menu có giá.',a:[['1','Mặt tiền'],['2','Mâm hải sản'],['3','Bể hải sản'],['4','Ốc hương xào bắp']]}
-];
-const $=i=>document.getElementById(i),by=Object.fromEntries(Q.map(q=>[q.id,q]));
-const HEAD='<svg viewBox="0 0 52 38" aria-hidden="true"><path d="M0 6h14C28 2 44 8 44 19S28 36 14 32H0z" fill="currentColor"/><circle cx="29" cy="13" r="4" fill="#fff"/><circle cx="30" cy="13" r="2" fill="#1e120a"/><path d="M43 20h5l4-3m-4 3 4 3" stroke="currentColor" stroke-width="2" fill="none"/></svg>';
-let me=null,V={votes:[]},pick=null,ready=false;
-const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch{return null}};
-me=ls('yep-ten')||null;$('ai').value=me||'';
+// Bản chốt lúc khóa vote. Phần đối chiếu so từng phiếu ở đây với cơ sở dữ liệu.
+const PHIEU=[
+['2026-12-29T02:42:56.321218+00:00','Trúc','gocchill'],
+['2026-12-29T02:43:25.595575+00:00','Winter','quadem'],
+['2026-12-29T02:43:36.848978+00:00','Andy','hem15'],
+['2026-12-29T02:43:46.591394+00:00','Mừng','moc'],
+['2026-12-29T02:44:45.773754+00:00','Nhiiiii','quadem'],
+['2026-12-29T02:47:41.883886+00:00','Rắn Cực Độc','quadem'],
+['2026-12-29T02:50:01.909896+00:00','Trưởng Làng','quadem'],
+['2026-12-29T02:51:55.5133+00:00','luynh','gocchill'],
+['2026-12-29T02:53:40.814413+00:00','N','moc']];
+const QUAN={quadem:'Qua Đêm',gocchill:'Góc Chill',moc:'VIP Mộc',hem15:'Hẻm15 Beer',xeoxeo:'Xèo Xèo',phuong:'Phường Beer',namthem:'VIP Năm Thêm'};
+const API='https://tlpbfxriefndcwstodke.supabase.co/rest/v1/rpc/lay_phieu',KEY='sb_publishable_9Sc88nuJPjFQQR-pA6_wPw_JY2IDIBh'; // khóa công khai, chỉ xem được phiếu
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const HEAD='<svg viewBox="0 0 70 58" aria-hidden="true"><path d="M0 0h22C46 0 60 14 60 29S46 58 22 58H0z" fill="currentColor"/><circle cx="38" cy="19" r="6.500" fill="#fff"/><circle cx="40" cy="19" r="3" fill="#1e120a"/><path d="M59 30h6l5-4m-5 4 5 4" stroke="currentColor" stroke-width="2.500" fill="none"/></svg>';
+const gom=Object.keys(QUAN).map(q=>[q,PHIEU.filter(p=>p[2]==q)]).sort((a,b)=>b[1].length-a[1].length),max=gom[0][1].length;
+$('bang').innerHTML=gom.map(([q,v])=>`<div class="hang${v.length==max?' nhat':''}"><h3>${QUAN[q]}<span>${v.length} phiếu</span></h3>${v.length?`<div class="ran">${v.map((p,i)=>`<div class="dot" style="z-index:${9-i}">${esc(p[1])}</div>`).join('')}${HEAD}</div>`:'<p class="khong">Chưa ai chọn</p>'}</div>`).join('');
+const gio=t=>new Date(t).toLocaleTimeString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',hour12:false});
+$('so').innerHTML=PHIEU.map(([t,n,q])=>`<tr class="${q=='quadem'?'w':''}"><td>${gio(t)}</td><td>${esc(n)}</td><td>${QUAN[q]}</td></tr>`).join('');
 
-$('dua').innerHTML=Q.map(q=>`<button class="lane" data-l="${q.id}"><b>${q.t}</b><span class="n">0</span><span class="track"><span class="ran" style="display:block;width:46px">${HEAD}</span></span><span class="ds-ten"></span></button>`).join('');
-$('ds').innerHTML=Q.map(q=>`<article class="q" id="${q.id}"><div class="anh" tabindex="0" aria-label="Ảnh ${q.t}">${q.a.map(([f,c],i)=>`<button class="${f.startsWith('menu')?'m':''}" data-p="${q.id}" data-i="${i}"><img src="img/${q.id}-${f}.jpg" alt="${q.t}: ${c}" loading="lazy"><span>${c}</span></button>`).join('')}</div>
-<h3>${q.t}</h3><p class="gia">${q.gia}</p><p class="tt2">${q.dc}<br>${q.gio}. ${q.sao}<br>Gọi <a href="tel:${q.sdt.replace(/ /g,'')}">${q.sdt}</a></p>
-<ul>${q.mon.map(([m,g])=>`<li><span>${m}</span><b>${g}</b></li>`).join('')}</ul>${q.luu?`<p class="luu">${q.luu}</p>`:''}
-<div class="ai"></div><div class="nut"><button class="go" data-v="${q.id}">Vote quán này</button>${q.a.some(a=>a[0]=='menu')?`<button data-p="${q.id}" data-i="${q.a.findIndex(a=>a[0]=='menu')}">${q.id=='xeoxeo'?'Xem hóa đơn':'Xem menu'}</button>`:''}<a class="btn" href="${q.map}" target="_blank" rel="noopener">Bản đồ</a></div></article>`).join('');
+async function so(){
+ $('lai').disabled=true;$('khop').textContent='Đang so với cơ sở dữ liệu…';
+ try{
+  const r=await fetch(API,{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:'{}',signal:AbortSignal.timeout?.(15000)});if(!r.ok)throw 0;
+  const D=await r.json(),k=(t,n,q)=>[Date.parse(t),n,q].join('|'),S=new Set(D.map(d=>k(d.at,d.name,d.pick))),ok=PHIEU.filter(p=>S.has(k(...p))).length,luc=new Date().toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'});
+  $('khop').textContent=ok==PHIEU.length&&D.length==ok?`Khớp cả ${ok}/${PHIEU.length} phiếu: đúng tên, đúng quán, đúng giờ. Kiểm tra lúc ${luc}.`:`Không khớp: trang ghi ${PHIEU.length} phiếu, dữ liệu gốc có ${D.length} phiếu, trùng ${ok}. Báo người quản lý trang.`;
+ }catch{$('khop').textContent='Chưa kết nối được dữ liệu gốc nên chưa so được. Kết quả trên trang là bản chốt lúc khóa vote.'}
+ $('lai').disabled=false}
+$('lai').onclick=so;so();
 
-const all=()=>V.votes.filter(v=>by[v.pick]),same=(a,b)=>!!a&&!!b&&a.normalize('NFC').toLowerCase()===b.normalize('NFC').toLowerCase();
-const API='https://tlpbfxriefndcwstodke.supabase.co/rest/v1/rpc/',KEY='sb_publishable_9Sc88nuJPjFQQR-pA6_wPw_JY2IDIBh'; // khóa công khai, chỉ gọi được 3 hàm vote
-const run=async(f,b={})=>{const r=await fetch(API+f,{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify(b)});if(!r.ok)throw Error(r.status);return r.json()};
-const nhan=v=>{V.votes=v;ready=true;draw()};
-function draw(){
- const L=all(),n={};Q.forEach(q=>n[q.id]=L.filter(v=>v.pick==q.id));
- const max=Math.max(0,...Q.map(q=>n[q.id].length)),mine=L.find(v=>same(v.name,me));
- for(const q of Q){const k=n[q.id].length,l=document.querySelector(`[data-l=${q.id}]`),c=$(q.id);
-  l.querySelector('.n').textContent=k;l.querySelector('.ds-ten').textContent=n[q.id].map(v=>v.name).join(', ');l.querySelector('.ran').style.width=k?`calc(46px + (100% - 72px)*${k/Math.max(max,4)})`:'46px';l.classList.toggle('dau',k>0&&k==max);
-  const t=mine?.pick==q.id;c.classList.toggle('toi',t);c.querySelector('[data-v]').textContent=t?'Phiếu của bạn, bấm để rút':'Vote quán này';
-  c.querySelector('.ai').replaceChildren(...n[q.id].map(v=>{const s=document.createElement('span');s.textContent=String(v.name||'Ẩn danh').slice(0,40);
-   return s}))}
- if(!ready)return;
- const top=Q.filter(q=>max&&n[q.id].length==max);
- $('tt').textContent=!L.length?'Chưa có phiếu nào. Bấm tên quán để xem ảnh và menu.':top.length>1?`${L.length} phiếu. Đang hòa: ${top.map(q=>q.t).join(', ')}.`:`${L.length} phiếu. ${top[0].t} đang dẫn đầu.`;
-}
-async function save(){
- const name=$('ai').value.replace(/\s+/g,' ').trim();if(!name)return;
- $('chot').disabled=true;$('chot').textContent='Đang lưu…';$('loi').textContent='';
- try{const v=await run('vote',{p_ten:name,p_quan:pick});me=name;ls('yep-ten',name);nhan(v);$('ten').close();scrollTo({top:0})}catch{$('loi').textContent='Chưa lưu được phiếu. Kiểm tra mạng rồi bấm lại.'}
- $('chot').disabled=false;$('chot').textContent='Chốt phiếu'}
-$('f').onsubmit=e=>{e.preventDefault();save()};
-
-let P=null,I=0;
-function show(){const q=by[P],[f,c]=q.a[I];$('toa').src=`img/${P}-${f}.jpg`;$('toa').alt=`${q.t}: ${c}`;$('tot').textContent=`${q.t}: ${c}`;zoom(false)}
-function zoom(z){$('to').classList.toggle('z',z);$('zo').textContent=z?'Thu nhỏ':'Phóng to'}
-const step=d=>{I=(I+d+by[P].a.length)%by[P].a.length;show()};
-$('lui').onclick=()=>step(-1);$('toi').onclick=()=>step(1);$('zo').onclick=$('toa').onclick=()=>zoom(!$('to').classList.contains('z'));
-$('to').onkeydown=e=>{if($('to').classList.contains('z'))return;if(e.key=='ArrowLeft')step(-1);if(e.key=='ArrowRight')step(1)};
-document.onclick=async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
- if('x'in d)b.closest('dialog').close();
- if(d.l)$(d.l).scrollIntoView();
- if(d.p){P=d.p;I=+d.i;show();$('to').showModal()}
- if(d.v){if($(d.v).classList.contains('toi')){b.disabled=true;try{nhan(await run('rut_phieu',{p_ten:me}))}catch{b.textContent='Chưa rút được, thử lại'}b.disabled=false;return}
-  pick=d.v;$('tenh').textContent='Vote '+by[pick].t;$('loi').textContent='';$('ten').showModal()}};
-draw();
-const tai=()=>run('lay_phieu').then(nhan,()=>{if(!ready)$('tt').textContent='Chưa lấy được kết quả, đang thử lại…'});
-tai();setInterval(()=>{if(!document.hidden)tai()},8000);
+const zoom=z=>{$('to').classList.toggle('z',z);$('zo').textContent=z?'Thu nhỏ':'Phóng to'};
+document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{$('toa').src=b.dataset.a;$('toa').alt=b.querySelector('img').alt;zoom(false);$('to').showModal()});
+$('zo').onclick=$('toa').onclick=()=>zoom(!$('to').classList.contains('z'));$('dong').onclick=()=>$('to').close();
 }
 </script>
 </body></html>
